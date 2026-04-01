@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio Profissional</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            margin: 10px;
+            background: white;
+            border-radius: 8px;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        ul {
+            line-height: 1.6;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Seu Nome Aqui</h1>
+    <p>Assistente Administrativo Multifuncional</p>
+</header>
+
+<section>
+    <h2>Sobre Mim</h2>
+    <p>
+        Profissional versátil com experiência nas áreas administrativa, comercial, logística,
+        audiovisual e controle de qualidade. Proativo, organizado e focado em resultados,
+        com facilidade em adaptação e trabalho em equipe.
+    </p>
+</section>
+
+<section>
+    <h2>Áreas de Atuação</h2>
+    <ul>
+        <li>Auxiliar Administrativo / Escritório</li>
+        <li>Consultor de Vendas</li>
+        <li>Almoxarifado / Logística</li>
+        <li>Operador de Mídia Audiovisual</li>
+        <li>Técnico em Qualidade</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Experiências e Habilidades</h2>
+    <ul>
+        <li>Organização de documentos e rotinas administrativas</li>
+        <li>Atendimento ao cliente e técnicas de vendas</li>
+        <li>Controle de estoque e logística</li>
+        <li>Edição e operação de mídias audiovisuais</li>
+        <li>Controle de qualidade e melhoria de processos</li>
+        <li>Boa comunicação e trabalho em equipe</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Objetivo</h2>
+    <p>
+        Atuar em um ambiente dinâmico onde eu possa aplicar minhas habilidades,
+        contribuir para o crescimento da empresa e continuar me desenvolvendo profissionalmente.
+    </p>
+</section>
+
+<section>
+    <h2>Contato</h2>
+    <p>Email: seuemail@email.com</p>
+    <p>Telefone: (00) 00000-0000</p>
+</section>
+
+<footer>
+    <p>© 2026 - Seu Nome</p>
+</footer>
+
+</body>
+</html>
